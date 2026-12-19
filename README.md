@@ -1,0 +1,2 @@
+# Awesome-Edge-Security-Integrations
+
