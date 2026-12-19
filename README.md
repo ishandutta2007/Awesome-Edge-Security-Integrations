@@ -54,90 +54,90 @@ The global **Edge Security, SIEM & SOAR Integration** market is estimated at **$
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count.*
+*Sorted descending by GitHub Stars_Count.*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation platform uniting 400+ integrations, webhook listeners, custom JavaScript/Python nodes, and AI agents for automated SecOps and edge webhook routing.
 
-- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native edge router and reverse proxy with automatic TLS, middleware plugins, CrowdSec/WAF integrations, and OpenTelemetry export.
 
-- **[Sentry (Self-Hosted)](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+- **[Sentry (Self-Hosted)](https://github.com/getsentry/sentry)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
   Industry-standard open-source error monitoring and performance platform deployable on your own infrastructure with full GitHub, GitLab, and source-map integrations.
 
-- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive open-source vulnerability, misconfiguration, and secret scanner integrating natively into CI/CD pipelines, Kubernetes, and edge container registries.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Enterprise-grade open-source Identity and Access Management (IAM) solution supporting OIDC, SAML 2.0, and zero-trust edge proxy integrations.
 
-- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
+- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub_Stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
   Linux Foundation open-source fork of Terraform supporting the entire ecosystem of Cloudflare, AWS, Fastly, Okta, and Kubernetes providers with client-side state encryption.
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Flexible open-source Identity Provider (IdP) supporting OIDC, SAML, LDAP, SCIM 2.0, and programmable Python webhook/policy integrations for edge access control.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source, TypeScript-first Zapier and Workato alternative featuring modular integration Pieces, webhook triggers, branching logic, and self-hosted Docker deployment.
 
-- **[Vector (Datadog)](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector (Datadog)](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-throughput, memory-safe open-source observability and security log pipeline written in Rust for parsing, redacting PII, and routing edge WAF/proxy logs to any SIEM or S3 archive.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Comprehensive open-source XDR and SIEM platform unifying endpoint security, cloud/edge log analysis, intrusion detection, vulnerability scanning, and active response rules.
 
-- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
+- **[CrowdSec](https://github.com/crowdsecurity/crowdsec)** [![GitHub_Stars](https://img.shields.io/github/stars/crowdsecurity/crowdsec?style=social&color=white)](https://github.com/crowdsecurity/crowdsec/stargazers)  
   Collaborative open-source Intrusion Prevention System (IPS) and threat-intelligence engine integrating via bouncers with Cloudflare, NGINX, Caddy, Traefik, and Linux firewalls.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated general-purpose policy engine enabling unified, context-aware authorization and policy-as-code across edge proxies, Envoy, Kubernetes, and CI/CD.
 
-- **[Webhook (`adnanh/webhook`)](https://github.com/adnanh/webhook)** [![GitHub stars](https://img.shields.io/github/stars/adnanh/webhook?style=social&color=white)](https://github.com/adnanh/webhook/stargazers)  
+- **[Webhook (`adnanh/webhook`)](https://github.com/adnanh/webhook)** [![GitHub_Stars](https://img.shields.io/github/stars/adnanh/webhook?style=social&color=white)](https://github.com/adnanh/webhook/stargazers)  
   Lightweight, configurable open-source incoming webhook server written in Go for securely verifying HMAC signatures and triggering shell or API remediation hooks at the edge.
 
-- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic, open-source signature format enabling SecOps teams to write detection rules once and convert them for any SIEM or log pipeline.
 
-- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
+- **[BunkerWeb](https://github.com/bunkerity/bunkerweb)** [![GitHub_Stars](https://img.shields.io/github/stars/bunkerity/bunkerweb?style=social&color=white)](https://github.com/bunkerity/bunkerweb/stargazers)  
   Next-generation, open-source Web Application Firewall (WAF) built on NGINX with native integrations for CrowdSec, ModSecurity OWASP CRS, ClamAV, and Let's Encrypt.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF graduated cloud-native runtime security engine using eBPF to detect anomalous container and host behavior in real time and emit alerts to Falcosidekick integrations.
 
-- **[Woodpecker CI](https://github.com/woodpecker-ci/woodpecker)** [![GitHub stars](https://img.shields.io/github/stars/woodpecker-ci/woodpecker?style=social&color=white)](https://github.com/woodpecker-ci/woodpecker/stargazers)  
+- **[Woodpecker CI](https://github.com/woodpecker-ci/woodpecker)** [![GitHub_Stars](https://img.shields.io/github/stars/woodpecker-ci/woodpecker?style=social&color=white)](https://github.com/woodpecker-ci/woodpecker/stargazers)  
   Lightweight, container-native open-source CI/CD engine executing automated security scans, OpenTofu deployments, and edge worker builds on Git events.
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
   CNCF graduated, ultra-fast telemetry processor written in C widely deployed at edge nodes to filter, enrich, and forward security and access logs with minimal memory footprint.
 
-- **[Graylog (Open Core)](https://github.com/Graylog2/graylog2-server)** [![GitHub stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
+- **[Graylog (Open Core)](https://github.com/Graylog2/graylog2-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Graylog2/graylog2-server?style=social&color=white)](https://github.com/Graylog2/graylog2-server/stargazers)  
   Scalable open-source log management and SIEM analytics engine supporting pipeline rules, threat-intelligence matching, and high-volume edge log ingestion.
 
-- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
+- **[MISP (Malware Information Sharing Platform)](https://github.com/MISP/MISP)** [![GitHub_Stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers)  
   Open-source threat-intelligence platform for sharing and syncing Indicators of Compromise (IoCs) directly into edge firewalls and SIEMs.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Open-source identity-aware access proxy integrating Okta, Authentik, Keycloak, and Google Workspace with internal web apps and edge services for continuous zero-trust verification.
 
-- **[OpenTelemetry Collector (`opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector (`opentelemetry-collector-contrib`)](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   Vendor-neutral open-source telemetry pipeline uniting traces, metrics, and security audit logs across edge proxies, microservices, and cloud backends.
 
-- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
+- **[Coraza WAF](https://github.com/corazawaf/coraza)** [![GitHub_Stars](https://img.shields.io/github/stars/corazawaf/coraza?style=social&color=white)](https://github.com/corazawaf/coraza/stargazers)  
   Enterprise-grade open-source OWASP CRS-compatible WAF library written in Go for Caddy, Envoy, and Traefik edge proxies.
 
-- **[Tracecat](https://github.com/TracecatHQ/tracecat)** [![GitHub stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
+- **[Tracecat](https://github.com/TracecatHQ/tracecat)** [![GitHub_Stars](https://img.shields.io/github/stars/TracecatHQ/tracecat?style=social&color=white)](https://github.com/TracecatHQ/tracecat/stargazers)  
   Modern, developer-friendly open-source security alert automation and SOAR platform built with Python and React featuring YAML/visual playbooks and AI-assisted alert triage.
 
-- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub_Stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
   Scalable open-source Security Incident Response Platform (SIRP) and observable analysis engine for SOC investigations.
 
-- **[Shuffle](https://github.com/shuffle/Shuffle)** [![GitHub stars](https://img.shields.io/github/stars/shuffle/Shuffle?style=social&color=white)](https://github.com/shuffle/Shuffle/stargazers)  
+- **[Shuffle](https://github.com/shuffle/Shuffle)** [![GitHub_Stars](https://img.shields.io/github/stars/shuffle/Shuffle?style=social&color=white)](https://github.com/shuffle/Shuffle/stargazers)  
   Flagship open-source Security Orchestration, Automation, and Response (SOAR) platform connecting SIEMs, firewalls, threat-intel feeds, and ticketing tools into automated incident-response workflows.
 
-- **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falcosidekick?style=social&color=white)](https://github.com/falcosecurity/falcosidekick/stargazers)  
+- **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falcosidekick?style=social&color=white)](https://github.com/falcosecurity/falcosidekick/stargazers)  
   Open-source integration daemon connecting Falco runtime security events to 60+ destinations including Slack, PagerDuty, Kafka, NATS, Loki, Elasticsearch, and AWS Lambda.
 
-- **[OpenSearch Security Analytics](https://github.com/opensearch-project/security-analytics)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
+- **[OpenSearch Security Analytics](https://github.com/opensearch-project/security-analytics)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
   Open-source SIEM analytics engine for OpenSearch supporting Sigma detection rules, threat-intelligence matching, and high-volume edge log correlation.
 
 ---
