@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Integrations & Logpush](https://cloudflare.com)**  
-
-  One-click edge integration hub connecting Cloudflare WAF, Zero Trust, and Workers directly with SIEMs, observability platforms, identity providers, and serverless edge hooks.
-
-
-
-- **[Workato](https://workato.com)**  
-
-  Enterprise integration and iPaaS automation platform connecting security tools, HRIS, ticketing systems, and cloud infrastructure with SOC 2-compliant recipes and RBAC.
-
-
-
-- **[Zapier](https://zapier.com)**  
-
-  No-code workflow automation platform uniting 7,000+ cloud applications via webhook triggers, security alert notifications, and automated incident ticketing.
-
-
-
-- **[Datadog (Cloud SIEM & Edge Integrations)](https://datadoghq.com)**  
-
-  Full-stack observability and Cloud SIEM platform featuring 800+ turnkey integrations for ingesting Cloudflare, Fastly, AWS WAF, and Okta logs into real-time security detection rules.
-
-
-
-- **[Splunk Enterprise Security & SOAR](https://splunk.com)**  
-
-  Enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform ingesting edge firewall logs and automating threat containment playbooks.
-
-
-
-- **[Sumo Logic (Cloud SIEM)](https://sumologic.com)**  
-
-  Cloud-native log analytics and SIEM platform offering pre-built integrations for CDN/WAF telemetry, automated threat correlation, and compliance auditing.
-
-
-
-- **[HashiCorp Terraform & HCP Terraform](https://terraform.io)**  
-
-  Industry-standard Infrastructure-as-Code platform managing edge DNS, WAF rules, Zero Trust policies, and cloud security configurations declaratively across thousands of providers.
-
-
-
-- **[GitHub Actions](https://github.com)**  
-
-  Event-driven CI/CD and security automation platform executing OIDC-authenticated edge deployments, secret scanning, and automated policy-as-code checks on every commit.
-
-
-
-- **[Vercel (Log Drains, Firewall & Marketplace Integrations)](https://vercel.com)**  
-
-  Frontend edge cloud offering real-time security/edge Log Drains, Vercel Firewall rules, and one-click integrations with Sentry, Datadog, Checkly, and identity providers.
-
-
-
-- **[Sentry](https://sentry.io)**  
-
-  Developer-first error tracking and performance observability platform integrating directly with GitHub, Vercel, Cloudflare Workers, and Slack for instant release-aware triage.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Cloudflare Integrations & Logpush](https://cloudflare.com)** | One-click edge integration hub connecting Cloudflare WAF, Zero Trust, and Workers directly with SIEMs, observability platforms, identity providers, and serverless edge hooks. | Pro plan from **$20/mo** (annual); Logpush overages **$0.03/GB** internal / **$0.10/GB** external | Free forever: **25 GB/mo** internal exports, **25 GB/mo** external exports, **1 GB/mo** transformations |
+| **[Workato](https://workato.com)** | Enterprise integration and iPaaS automation platform connecting security tools, HRIS, ticketing systems, and cloud infrastructure with SOC 2-compliant recipes and RBAC. | Pro plan starts at **$75–$100/mo** (2,500–3,500 credits/mo, up to 3 users) | Free plan: **one-time grant of 50,000 credits** |
+| **[Zapier](https://zapier.com)** | No-code workflow automation platform uniting 7,000+ cloud applications via webhook triggers, security alert notifications, and automated incident ticketing. | Professional plan from **$19.99/mo** billed annually (**$29.99/mo** monthly) for 750 tasks/mo | Free forever: **100 tasks/mo**, 2-step Zaps only, 15-min polling |
+| **[Datadog (Cloud SIEM & Edge Integrations)](https://datadoghq.com)** | Full-stack observability and Cloud SIEM platform featuring 800+ turnkey integrations for ingesting Cloudflare, Fastly, AWS WAF, and Okta logs into real-time security detection rules. | Cloud SIEM **$5.00 per 1M analyzed events/mo** (annual) + **$0.10/GB** log ingestion; Pro Infra **$15/host/mo** | **14-day free trial** (30 days via PoC); reverts to free tier (**up to 5 hosts**, 1-day metric retention) |
+| **[Splunk Enterprise Security & SOAR](https://splunk.com)** | Enterprise SIEM and Security Orchestration, Automation, and Response (SOAR) platform ingesting edge firewall logs and automating threat containment playbooks. | Base Splunk Enterprise from **~$2,277 per GB/day annually** (ES & SOAR are custom add-ons) | **60-day free trial** (**500 MB–5 GB/day**); SOAR Community Edition free forever (**100 actions/day**, 1 tenant, max 5 open cases) |
+| **[Sumo Logic (Cloud SIEM)](https://sumologic.com)** | Cloud-native log analytics and SIEM platform offering pre-built integrations for CDN/WAF telemetry, automated threat correlation, and compliance auditing. | Enterprise Suite / Cloud Flex Credits (custom quote; **unlimited users**) | **14-day sandbox trial** (preloaded data) or **30-day full-access trial** (live data ingestion, no credit card) |
+| **[HashiCorp Terraform & HCP Terraform](https://terraform.io)** | Industry-standard Infrastructure-as-Code platform managing edge DNS, WAF rules, Zero Trust policies, and cloud security configurations declaratively across thousands of providers. | Essentials plan from **$0.10/resource/mo** (3 concurrent runs) | Free forever: **up to 500 managed resources**, unlimited users, **1 concurrent run** |
+| **[GitHub Actions](https://github.com)** | Event-driven CI/CD and security automation platform executing OIDC-authenticated edge deployments, secret scanning, and automated policy-as-code checks on every commit. | **Free** for public repos; private overages **$0.006/min** (2-core Linux), **$0.010/min** (Windows), **$0.062/min** (macOS) | Free forever: **2,000 Linux min/mo** ($12 compute credit) on private repos; **unlimited** on public repos |
+| **[Vercel (Log Drains, Firewall & Marketplace Integrations)](https://vercel.com)** | Frontend edge cloud offering real-time security/edge Log Drains, Vercel Firewall rules, and one-click integrations with Sentry, Datadog, Checkly, and identity providers. | Pro plan from **$20/mo** per deploying seat (includes $20 usage credit & 1 TB bandwidth) | Hobby free forever (non-commercial): **100 GB/mo** bandwidth, **1M** CDN requests/mo, **100** deployments/day, 1 concurrent build |
+| **[Sentry](https://sentry.io)** | Developer-first error tracking and performance observability platform integrating directly with GitHub, Vercel, Cloudflare Workers, and Slack for instant release-aware triage. | Team plan from **$26/mo** annual (**$29/mo** monthly) for 50k errors & 5M spans | Developer free forever: **1 user**, **5,000 errors/mo**, **5M spans/mo**, **50** replays/mo, **5 GB** logs, 30-day lookback |
 
 
 
